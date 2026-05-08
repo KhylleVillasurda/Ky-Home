@@ -1,0 +1,20 @@
+# Build artifacts
+/target/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment and Secrets
+.env
+.env.*
+
+# Project specific ignores
+docs/PERSONA_PREFERENCE.md
+
+# Database
+*.db
+*.db-shm
+*.db-wal
